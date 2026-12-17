@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: #8f8f8f;
+}
+
+.row {
+    display: table;
+    clear: both;
+    width: 100%;
+}
+
+.col-3 {
+    float: left;
+    width: calc(100% * 4 / 12);
+}
+
+.col-9 {
+    float: left;
+    width: calc(100% * 8 / 12);
+}
+
+.navbar li {
+    text-decoration: none;
+    display: inline-block;
+    padding: 20px;
+    margin: 0 30px;
+}
+
+nav {
+    text-align: right;
+}
+
+a:link,A:visited{
+    color: #fff;
+}
+
